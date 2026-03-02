@@ -1,0 +1,1 @@
+sys_configpayrollSELECT 'id', 'pass' from 'rustan.admin' where 'id' = @username and 'pass' = @passwordPRIMARY
